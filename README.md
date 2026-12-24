@@ -1,2 +1,2 @@
-I'm an experienced full stack engineer with specialization in Web Automation, Crawling and Scraping. 
-Please refer to my website https://srikanth.ch/
+Software engineer with 2+ years of experience.
+Please refer to my website https://srikanth.ch
